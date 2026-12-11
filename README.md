@@ -1,16 +1,49 @@
-## Hi there 👋
+## KAEL/KAELIX
+<img width="1000" height="500" alt="IMG_8667" src="https://github.com/user-attachments/assets/468935c5-57ad-4842-b55e-244c19a0c808" />
 
-<!--
-**kaebeforethewormdevours/kaebeforethewormdevours** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=30&pause=1000&color=AFAFAF&width=435&lines=to+yearn+%2C+to+bite+%2C+to+devour+.+.+.)](https://git.io/typing-svg)
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<b>19</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>kael / kaelix</b><br><br>
+<i>rare as fuck</i><br><br>
+<b>i love coffee</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>hit that follow button yo 😂✌️</b><br><br>
+<i>idgaf like ever but if i do yu is special</i>
+
+</div>
+
+
+<img width="1500" height="100" alt="IMG_8670" src="https://github.com/user-attachments/assets/db2f76c8-ee01-4849-9170-4bfca8304c50" />
+
+<div align="center">
+  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fraunces&pause=1000&color=EFEFEF&width=435&lines=ME+WITH+COFFEE!!!+%E2%86%93+%E2%86%93+%E2%86%93+%E2%86%93)](https://git.io/typing-svg)
+
+<div align="center">
+  
+  <img width="300" height="300" alt="IMG_8663" src="https://github.com/user-attachments/assets/5999cb64-cf64-4324-8c6e-a69c57753cf9" />
+
+
+<div align="center">
+
+ <b>ancient greek myth enthusiast</b><br><br>
+✦ <b>i listen to ;</b> ↳<br>
+<i>Brent Faiyaz, Tyler The Creator, A$AP Rocky, Kanye West, CAS, Chris Brown, PARTYNEXTDOOR, The Neighbourhood & more.</i>
+
+</div>
+
+
+<img width="1199" height="300" alt="IMG_8684" src="https://github.com/user-attachments/assets/d3176897-7b4d-4ff5-8f68-944cf60b5c12" />
+
+<div align="center">
+
+✦ <b>pls int with me whenever ,</b> <i>i dont bite</i> ✦<br><br>
+✦ <i>if u thnk im cool</i> <b>then b my friend</b> ✦
+
+</div>
+
+<img width="633" height="366" alt="IMG_8685" src="https://github.com/user-attachments/assets/f2099600-147a-43f8-b096-4bb696d280fe" />
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Anton&weight=500&size=30&pause=1000&color=949AB5&width=435&lines=%23SWAGADDICT)](https://git.io/typing-svg)
