@@ -7,7 +7,7 @@
 
 <b>19</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>kael / kaelix</b><br><br>
 <i>rare as fuck</i><br><br>
-<b>i love coffee</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>hit that follow button yo 😂✌️</b><br><br>
+<b>i love caffeine</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>hit that follow button yo 😂✌️</b><br><br>
 <i>idgaf like ever but if i do yu is special</i>
 
 </div>
