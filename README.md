@@ -63,3 +63,18 @@
   <img src="1EF72D76-A1EC-4DAC-BBB2-C63FA8B74E79.gif" width="450" />
   
 </p>
+
+<details>
+  
+<summary><b>buttons / blinkies abt me !1! ✦</b></summary>
+<br>
+
+<p align="center">
+  <img width="150" height="20" alt="IMG_8741" src="https://github.com/user-attachments/assets/c2485928-4b22-41b1-b777-250801480a1a" />
+</p>
+
+</details>
+
+
+
+
