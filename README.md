@@ -1,5 +1,7 @@
 <img width="499" height="274" alt="1EF72D76-A1EC-4DAC-BBB2-C63FA8B74E79" src="https://github.com/user-attachments/assets/e73c4b16-abee-406a-9ac7-afbfac95bed9" />
+
 ## A Quick One Before the Eternal Worm Devours Connecticut,
+
 <img width="1000" height="500" alt="IMG_8667" src="https://github.com/user-attachments/assets/468935c5-57ad-4842-b55e-244c19a0c808" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=30&pause=1000&color=AFAFAF&width=435&lines=to+yearn+%2C+to+bite+%2C+to+devour+.+.+.)](https://git.io/typing-svg)
