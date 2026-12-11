@@ -2,7 +2,7 @@
 
 <img width="499" height="274" alt="1EF72D76-A1EC-4DAC-BBB2-C63FA8B74E79" src="https://github.com/user-attachments/assets/e73c4b16-abee-406a-9ac7-afbfac95bed9" />
 
-## A Quick One Before the Eternal Worm Devours Connecticut,
+## 𓏵 𝐀 𝐐𝐮𝐢𝐜𝐤 𝐎𝐧𝐞 𝐁𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐄𝐭𝐞𝐫𝐧𝐚𝐥 𝐖𝐨𝐫𝐦 𝐃𝐞𝐯𝐨𝐮𝐫𝐬 𝐂𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐜𝐮𝐭,𓏵
 
 <img width="1000" height="500" alt="IMG_8667" src="https://github.com/user-attachments/assets/468935c5-57ad-4842-b55e-244c19a0c808" />
 
@@ -12,7 +12,7 @@
 
 <b>𝟗𝐓𝐄𝐄𝐍</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>kae / kael / kaelix</b><br><br>
 <i>rare as fuck</i><br><br>
-<b>i love caffeine</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>hit that follow button yo 😂✌️</b><br><br>
+<b>i love caffeine</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>hit that follow button yo 😂✌️</b><br><br> 𓏵
 <i>idgaf like ever but if i do yu is special</i>
 
 </div>
@@ -42,7 +42,7 @@
 <div align="center">
 
 ✦ <b>pls int with me whenever ,</b> <i>i dont bite</i> ✦<br><br>
-✦ <i>if u thnk im cool</i> <b>then b my friend</b> ✦
+𓏵 <i>if u thnk im cool</i> <b>then b my friend</b> ✦
 
 </div>
 
