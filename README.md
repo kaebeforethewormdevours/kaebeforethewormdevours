@@ -107,4 +107,12 @@
 
 </details>
 
+<img width="1500" height="100" alt="IMG_8670" src="https://github.com/user-attachments/assets/db2f76c8-ee01-4849-9170-4bfca8304c50" />
 
+
+<div align="center">
+
+  𝐘𝐨𝐮 𝐞𝐢𝐭𝐡𝐞𝐫 𝐡𝐚𝐭𝐞 𝐦𝐞 𝐨𝐫 𝐥𝐨𝐯𝐞 𝐦𝐞
+𝐍𝐞𝐢𝐭𝐡𝐞𝐫 𝐨𝐟 𝐭𝐡𝐚𝐭 𝐞𝐚𝐭𝐬 𝐦𝐲 𝐝𝐢𝐜𝐤 .
+
+</div>
