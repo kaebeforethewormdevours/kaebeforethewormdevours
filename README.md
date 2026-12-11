@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<b>𝟗𝐓𝐄𝐄𝐍</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>kae / kael / kaelix</b><br><br>
+<b>𝟗𝐓𝐄𝐄𝐍</b> 𓏵 <b>𝐇𝐄┃𝐇𝐈𝐌</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>kae / kael / kaelix</b><br><br>
 <i>rare as fuck</i><br><br>
 <b>i love caffeine</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>hit that follow button yo 😂✌️</b><br><br> 𓏵
 <i>idgaf like ever but if i do yu is special</i>
