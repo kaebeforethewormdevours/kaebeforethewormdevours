@@ -1,3 +1,4 @@
+<img width="499" height="274" alt="1EF72D76-A1EC-4DAC-BBB2-C63FA8B74E79" src="https://github.com/user-attachments/assets/e73c4b16-abee-406a-9ac7-afbfac95bed9" />
 ## A Quick One Before the Eternal Worm Devours Connecticut,
 <img width="1000" height="500" alt="IMG_8667" src="https://github.com/user-attachments/assets/468935c5-57ad-4842-b55e-244c19a0c808" />
 
@@ -5,7 +6,7 @@
 
 <div align="center">
 
-<b>19</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>kael / kaelix</b><br><br>
+<b>𝟗𝐓𝐄𝐄𝐍</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>kae / kael / kaelix</b><br><br>
 <i>rare as fuck</i><br><br>
 <b>i love caffeine</b> &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; <b>hit that follow button yo 😂✌️</b><br><br>
 <i>idgaf like ever but if i do yu is special</i>
@@ -26,9 +27,8 @@
 
 <div align="center">
 
- <b>ancient greek myth enthusiast</b><br><br>
-✦ <b>i listen to ;</b> ↳<br>
-<i>Brent Faiyaz, Tyler The Creator, A$AP Rocky, Kanye West, CAS, Chris Brown, PARTYNEXTDOOR, The Neighbourhood & more.</i>
+ <b>no1 baskbear’s coffee enthusiast</b><br><br>
+
 
 </div>
 
@@ -46,4 +46,16 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Anton&weight=500&size=30&pause=1000&color=949AB5&width=435&lines=%23SWAGADDICT)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Anton&weight=500&size=30&pause=1000&color=808690&width=435&lines=%23SWAGADDICT)](https://git.io/typing-svg)
+
+<p align="center">
+
+![](https://komarev.com/ghpvc/?username=kaebeforethewormdevours&color=000000)
+
+</p>
+
+<p align="center">
+  
+  <img src="1EF72D76-A1EC-4DAC-BBB2-C63FA8B74E79.gif" width="450" />
+  
+</p>
