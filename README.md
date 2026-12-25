@@ -42,7 +42,7 @@
 <div align="center">
 
 ✦ <b>pls int with me whenever ,</b> <i>i dont bite</i> ✦<br><br>
-𓏵 <i>if u thnk im cool</i> <b>then b my friend</b> ✦
+𓏵 
 
 </div>
 
@@ -111,8 +111,5 @@
 
 
 <div align="center">
-
-  𝐘𝐨𝐮 𝐞𝐢𝐭𝐡𝐞𝐫 𝐡𝐚𝐭𝐞 𝐦𝐞 𝐨𝐫 𝐥𝐨𝐯𝐞 𝐦𝐞
-𝐍𝐞𝐢𝐭𝐡𝐞𝐫 𝐨𝐟 𝐭𝐡𝐚𝐭 𝐞𝐚𝐭𝐬 𝐦𝐲 𝐝𝐢𝐜𝐤 .
 
 </div>
