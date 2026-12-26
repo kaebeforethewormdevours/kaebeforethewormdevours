@@ -10,6 +10,12 @@
   <b>𝟗𝐓𝐄𝐄𝐍 𓏵 𝐇𝐄 ⋮ 𝐇𝐈𝐌</b> &nbsp;&nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp;&nbsp; <b>kae , kael , kaelix</b>
 </p>
 
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=kaebeforethewormdevours&label=bloody+gauzes&color=red" />
+</div>
+
+
+
 <p align="center">
 <img width="700" height="500" alt="IMG_9061" src="https://github.com/user-attachments/assets/928155b6-4f14-44e6-b3da-b157ab5acd82" />
 
