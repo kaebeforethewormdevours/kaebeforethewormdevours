@@ -39,7 +39,7 @@
     <summary><b>DNI &amp; BYI.</b></summary>
     <br>
     <p>
-      <b>DNIs:</b> dw, hh, tadc fandoms, aged below 16 (iwec), no romantic intentions, party-pooper. that’s all just don’t be a dick in general.
+      <b>DNIs:</b> dw, hh, tadc fandoms, aged below 16 (iwec), interactions w romantic intentions, party-pooper. that’s all just don’t be a dick in general.
     </p>
     <p>
       <b>BYI:</b><br>
