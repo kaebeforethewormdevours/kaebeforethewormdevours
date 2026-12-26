@@ -11,7 +11,7 @@
 </p>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=kaebeforethewormdevours&label=bloody+gauzes&color=red" />
+  <img src="https://komarev.com/ghpvc/?username=kaebeforethewormdevours&label=bloody+gauzes+used&color=red" />
 </div>
 
 
