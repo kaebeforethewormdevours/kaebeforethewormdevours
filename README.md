@@ -11,7 +11,8 @@
 </p>
 
 <p align="center">
-<img width="400" height="400" alt="IMG_9075" src="https://github.com/user-attachments/assets/4e0a6525-0376-4c25-aae0-96b971188332" />
+<img width="700" height="500" alt="IMG_9061" src="https://github.com/user-attachments/assets/928155b6-4f14-44e6-b3da-b157ab5acd82" />
+
 </p>
 
 <div align="center">
@@ -45,4 +46,23 @@
   </details>
 </div>
 
-<img width="700" height="500" alt="IMG_9061" src="https://github.com/user-attachments/assets/928155b6-4f14-44e6-b3da-b157ab5acd82" />
+<img width="700" height="400" alt="IMG_9059" src="https://github.com/user-attachments/assets/42e4adaa-3320-459b-afe2-990e7a3a7315" />
+
+<p align="center">
+˙ʇɥɓıu ʇǝınb ǝɥʇ suıɐʇs puɐ ɥɓnoɹɥʇ ʇɥɓıɹ spǝǝlq pǝɹ ʞɹɐp ǝɥʇ lıʇu∩
+'ɥʇɐǝuǝq uınɹ ǝɥʇ ǝpıɥ oʇ ǝznɐɓ ǝʇıɥʍ uı sǝɔɐɟ ɹno dɐɹʍ ǝM
+</p>
+
+<div align="center">
+  <details>
+    <summary><b>RLTBLSHI</b></summary>
+    <br>
+    <p>
+      <img width="80" src="https://github.com/user-attachments/assets/0136ce64-ed1b-40f7-b4d5-0e90600183d8" /> &nbsp;&nbsp;
+      <img width="80" src="https://github.com/user-attachments/assets/ce0fde63-264a-4109-8ce4-aadf717e9c8a" /> &nbsp;&nbsp;
+      <img width="80" src="https://github.com/user-attachments/assets/26d29096-1d8a-473b-9469-13ce3b2af20c" /> &nbsp;&nbsp;
+      <img width="80" src="https://github.com/user-attachments/assets/1c132902-cb16-445a-8d50-aa725154273b “ /> &nbsp;&nbsp;
+    </p>
+  </details>
+</div>
+#  ⠎⠞⠁⠽ ⠁⠇⠊⠧⠑
