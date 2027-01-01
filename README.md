@@ -7,7 +7,7 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Archive+Black&weight=500&size=90&duration=1000&pause=1000&color=9A0000&multiline=true&width=2600&height=500&lines=What+is+there+to+consume%3F;The+only+difference+between+a+kiss+and+a+bite+is;How+deep+the+teeth+goes%2C;Both+are+able+to+unalive.)
 
 <p align="center">
-  <b>𝟗𝐓𝐄𝐄𝐍 𓏵 𝐇𝐄 ⋮ 𝐇𝐈𝐌</b> &nbsp;&nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp;&nbsp; <b>kae , kael , kaelix</b>
+  <b>𝟗𝐓𝐄𝐄𝐍 𓏵 𝐇𝐄 ⋮ 𝐇𝐈𝐌</b> &nbsp;&nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp;&nbsp; <b>kae , kael , kaelix , igor</b>
 </p>
 
 <div align="center">
