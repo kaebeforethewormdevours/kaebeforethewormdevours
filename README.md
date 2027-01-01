@@ -26,31 +26,21 @@
     <summary><b>my interests.</b></summary>
     <br>
     <p>
-      <b>vibes:</b> gore, horror, horror/zombie games<br>
+      <b>i like:</b> gore, horror, horror/zombie games<br>
       <b>games:</b> all of RE, RDR, Silent Hill, TLOU 1 &amp; 2, DBD, The Evil Within<br>
-      <b>current obsession:</b> Resident Evil: Code Veronica RMK, Silver Palace, Greek Myth <i>(ball knowledge)</i><br>
-      <b>fav anime:</b> ROR & Parasyte
     </p>
   </details>
 </div>
 
 <div align="center">
   <details>
-    <summary><b>DNI &amp; BYI.</b></summary>
+    <summary><b>DNI</b></summary>
     <br>
     <p>
       <b>DNIs:</b> dw, hh, tadc fandoms, aged below 16 (iwec), interactions w romantic intentions, party-pooper. that’s all just don’t be a dick in general.
     </p>
     <p>
-      <b>BYI:</b><br>
-      • when i rp, i type slow keep that in mind.<br>
-      • ask b4 int in rp, otherwise just int freely!!<br>
-      • easily overstimulated while talking more than 2 ppl at a time so pardon me.<br>
-      • i panick a lot.<br>
-      • i love joking, i’m a humorous person so if you don’t like any jokes or sillies dni.
-    </p>
-  </details>
-</div>
+      
 
 <img width="700" height="400" alt="IMG_9059" src="https://github.com/user-attachments/assets/42e4adaa-3320-459b-afe2-990e7a3a7315" />
 
